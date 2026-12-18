@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matemetria kopie – narzędzie do kopii zapasowych</title><meta name="description" content="Wewnętrzne narzędzie serwisu Matemetria do zaszyfrowanych kopii zapasowych na Dysku Google.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://kinga75761.github.io/matemetria-info/"></head><body>
+<header><div class="wrap"><a class="brand" href="./"><svg viewBox="38 64 182 172" aria-hidden="true"><path d="M48 226 V92 L118 182 L186 92 V226" fill="none" stroke="#EEE8DF" stroke-width="7" stroke-linejoin="miter"/><path d="M186 92 L210 74" fill="none" stroke="#BD795C" stroke-width="8"/></svg><span class="word">Matemetria<i>.</i></span></a>
+<p class="tag">Indywidualna nauka matematyki</p></div></header>
+<main><div class="wrap"><h1>Matemetria kopie</h1>
+<p class="lead">Wewnętrzne narzędzie techniczne serwisu korepetycji z matematyki „Matemetria”, które tworzy zaszyfrowane kopie zapasowe plików serwisu na Dysku Google jego administratorki.</p>
+<div class="note"><strong>Status:</strong> narzędzie jest w trakcie wdrażania i testowania. Poniższy opis dotyczy docelowego działania. Kopie zapasowe uznajemy za działające dopiero po sprawdzeniu, że da się je odtworzyć.</div>
+<h2>Do czego służy</h2>
+<p>Matemetria to prywatna platforma do prowadzenia lekcji matematyki online (tablica, rozmowa wideo, materiały). „Matemetria kopie” raz na dobę kopiuje pliki serwisu (m.in. materiały lekcyjne, zdjęcia i pliki tablic) oraz zrzut jego bazy danych do osobnego folderu na Dysku Google, aby w razie awarii można było je odtworzyć.</p>
+<h2>Jak to działa</h2>
+<ul><li>Zadanie uruchamia się automatycznie w prywatnym repozytorium serwisu (GitHub Actions).</li>
+<li>Pliki są <strong>szyfrowane przed wysłaniem</strong> do Google (hasła szyfrowania nie są przechowywane w Google).</li>
+<li>Dostęp do Dysku Google ogranicza się do zakresu <code>drive.file</code>: narzędzie widzi wyłącznie pliki i foldery, które samo utworzyło. Nie ma dostępu do pozostałych plików, zdjęć ani dokumentów na Dysku.</li></ul>
+<h2>Dla kogo</h2>
+<p>Narzędzie jest używane wyłącznie przez administratorkę serwisu na jej własnym koncie Google. Nie ma publicznego logowania i nie jest udostępniane innym osobom.</p>
+<nav class="links"><a href="prywatnosc.html">Polityka prywatności</a><a href="warunki.html">Warunki korzystania</a></nav>
+<h2>In English</h2>
+<p class="en">“Matemetria backups” is a private, internal tool of the Matemetria maths-tutoring service. It makes a daily, client-side-encrypted backup of the service’s own files into the owner’s Google Drive, using only the <code>drive.file</code> scope (access limited to files the tool itself creates). It has a single user (the service owner), is not offered to the public, and does not use Google user data for any other purpose. See the <a href="prywatnosc.html">privacy policy</a>.</p></div></main>
+<footer>
+<a href="./">Strona główna</a><a href="prywatnosc.html">Polityka prywatności</a><a href="warunki.html">Warunki korzystania</a>
+<p>Kontakt: <a href="mailto:matemetriabackup@gmail.com">matemetriabackup@gmail.com</a> · Ostatnia aktualizacja: 18 grudnia 2026</p></footer>
+</body></html>
